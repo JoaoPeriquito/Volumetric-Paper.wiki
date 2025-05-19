@@ -5,7 +5,7 @@ This page tracks all scientific hypotheses proposed for our paper.
 | Hypothesis | Status | Proposer | Notes |
 |------------|--------|----------|-------|
 |[Texture features show lack of cortex/medulla contrast on advanced DKD](#texture-features-show-lack-of-cortex/medulla-contrast-on-advanced-DKD)  | Under Review | @JoaoPeriquito |
-|[Hypothesis 2](#example 2)  | Under Review | @JoaoPeriquito |
+|[Hypothesis 2](#example-2)  | Under Review | @author |
 
 ## Hypothesis: Texture features show lack of cortex/medulla contrast on advanced stages
 
