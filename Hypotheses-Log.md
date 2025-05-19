@@ -20,3 +20,14 @@ It is expected low cortex/medulla differentiation at more advanced DKD stages (a
 - **Long Run Emphasis (LRE, GLRLM):** Highlights long uniform regions; high values imply smooth, low-contrast tissue.  
 - **Gray Level Non-Uniformity (GLN, GLRLM):** Evaluates intensity variation; low values suggest uniform, flat textures.  
 - **Zone Entropy (GLSZM):** Captures texture randomness; low values indicate simpler, more uniform tissue seen in advanced DK
+
+## Hypothesis: example 2
+
+**Proposed by**: @author
+**Status**: Under Review
+
+### **Background**:  
+some background
+
+### **Testing Plan**:
+how to test the hypothesis
