@@ -25,6 +25,7 @@ It is expected low cortex/medulla differentiation at more advanced DKD stages (a
 ## Hypothesis: example 2
 
 **Proposed by**: @author
+
 **Status**: Under Review
 
 ### **Background**:  
